@@ -1,0 +1,1513 @@
+{
+  "schema": "heypcb.design.v1",
+  "projectId": "688b4382cf14",
+  "title": "Inky PCB",
+  "components": [
+    {
+      "ref": "C12",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "1u",
+      "mpn": "CL21B105KBFNNNE",
+      "lcsc_id": "C28323",
+      "hide_ref": true
+    },
+    {
+      "ref": "FB1",
+      "lib_id": "SG:Ferrite",
+      "footprint": "SG:L_0603_1608Metric",
+      "value": "600R@100M",
+      "mpn": "BLM18BD601SN1D",
+      "lcsc_id": "C88976"
+    },
+    {
+      "ref": "J3",
+      "lib_id": "SG:Header_2",
+      "footprint": "SG:PinHeader_1x02_P2.54mm_Vertical",
+      "value": "CH3",
+      "mpn": "2011-1X02G00SB",
+      "lcsc_id": "C49569625",
+      "hide_ref": true
+    },
+    {
+      "ref": "C13",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "1u",
+      "mpn": "CL21B105KBFNNNE",
+      "lcsc_id": "C28323",
+      "hide_ref": true
+    },
+    {
+      "ref": "J7",
+      "lib_id": "SG:Header_2",
+      "footprint": "SG:PinHeader_1x02_P2.54mm_Vertical",
+      "value": "RESET",
+      "mpn": "2011-1X02G00SB",
+      "lcsc_id": "C49569625",
+      "hide_ref": true
+    },
+    {
+      "ref": "U9",
+      "lib_id": "SG:OPA333AIDBVR",
+      "footprint": "SG:SOT-23-5",
+      "value": "OPA333AIDBVR",
+      "mpn": "OPA333AIDBVR",
+      "lcsc_id": "C30878"
+    },
+    {
+      "ref": "R22",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "4k7",
+      "mpn": "0603WAF4701T5E",
+      "lcsc_id": "C23162",
+      "hide_ref": true
+    },
+    {
+      "ref": "R26",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_1206_3216Metric",
+      "value": "100m",
+      "mpn": "1206W4F100LT5E",
+      "lcsc_id": "C25334",
+      "hide_ref": true
+    },
+    {
+      "ref": "J2",
+      "lib_id": "SG:Header_2",
+      "footprint": "SG:PinHeader_1x02_P2.54mm_Vertical",
+      "value": "CH2",
+      "mpn": "2011-1X02G00SB",
+      "lcsc_id": "C49569625",
+      "hide_ref": true
+    },
+    {
+      "ref": "C6",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "R5",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "10k",
+      "mpn": "RT0603BRB0710KL",
+      "lcsc_id": "C860067"
+    },
+    {
+      "ref": "U7",
+      "lib_id": "SG:SHT31-DIS-B2.5kS",
+      "footprint": "SG:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm",
+      "value": "SHT31-DIS-B2.5kS",
+      "mpn": "SHT31-DIS-B2.5kS",
+      "lcsc_id": "C80862"
+    },
+    {
+      "ref": "R1",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "12k",
+      "mpn": "RT0603BRB0712KL",
+      "lcsc_id": "C860098"
+    },
+    {
+      "ref": "C11",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "C8",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "10n",
+      "mpn": "0603B103K500NT",
+      "lcsc_id": "C57112",
+      "hide_ref": true
+    },
+    {
+      "ref": "R2",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "10k",
+      "mpn": "RT0603BRB0710KL",
+      "lcsc_id": "C860067"
+    },
+    {
+      "ref": "R15",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "100R",
+      "mpn": "0603WAF1000T5E",
+      "lcsc_id": "C22775",
+      "hide_ref": true
+    },
+    {
+      "ref": "R16",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "100R",
+      "mpn": "0603WAF1000T5E",
+      "lcsc_id": "C22775",
+      "hide_ref": true
+    },
+    {
+      "ref": "D8",
+      "lib_id": "SG:USBLC6",
+      "footprint": "SG:SOT-23-6",
+      "value": "USBLC6-2SC6",
+      "mpn": "USBLC6-2SC6",
+      "lcsc_id": "C7519"
+    },
+    {
+      "ref": "C3",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663"
+    },
+    {
+      "ref": "R21",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "10k",
+      "mpn": "RT0603BRB0710KL",
+      "lcsc_id": "C860067",
+      "hide_ref": true
+    },
+    {
+      "ref": "R3",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "100k",
+      "mpn": "RT0603BRB07100KL",
+      "lcsc_id": "C860056"
+    },
+    {
+      "ref": "TP7",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "R20",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "10k",
+      "mpn": "RT0603BRB0710KL",
+      "lcsc_id": "C860067",
+      "hide_ref": true
+    },
+    {
+      "ref": "R19",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "33R",
+      "mpn": "0603WAF330JT5E",
+      "lcsc_id": "C23140",
+      "hide_ref": true
+    },
+    {
+      "ref": "C17",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "C33",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "4.7u",
+      "mpn": "CL21B475KAFNNNE",
+      "lcsc_id": "C98195",
+      "hide_ref": true
+    },
+    {
+      "ref": "C9",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "R18",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "4k7",
+      "mpn": "0603WAF4701T5E",
+      "lcsc_id": "C23162",
+      "hide_ref": true,
+      "sch_fields": {
+        "Reference": {
+          "dx": -12.7,
+          "dy": 8.445
+        }
+      }
+    },
+    {
+      "ref": "J4",
+      "lib_id": "SG:Header_2",
+      "footprint": "SG:PinHeader_1x02_P2.54mm_Vertical",
+      "value": "CH4",
+      "mpn": "2011-1X02G00SB",
+      "lcsc_id": "C49569625",
+      "hide_ref": true
+    },
+    {
+      "ref": "D1",
+      "lib_id": "SG:TVS",
+      "footprint": "SG:D_SOD-882",
+      "value": "PESD5V0",
+      "mpn": "PESD5V0S1UL,315",
+      "lcsc_id": "C85402"
+    },
+    {
+      "ref": "U2",
+      "lib_id": "SG:ADS1220IPWR",
+      "footprint": "SG:TSSOP-16_4.4x5mm_P0.65mm",
+      "value": "ADS1220IPWR",
+      "mpn": "ADS1220IPWR",
+      "lcsc_id": "C48263"
+    },
+    {
+      "ref": "C30",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "U3",
+      "lib_id": "SG:REF5025IDR",
+      "footprint": "SG:SOIC-8_3.9x4.9mm_P1.27mm",
+      "value": "REF5025IDR",
+      "mpn": "REF5025IDR",
+      "lcsc_id": "C544535"
+    },
+    {
+      "ref": "J1",
+      "lib_id": "SG:Header_2",
+      "footprint": "SG:PinHeader_1x02_P2.54mm_Vertical",
+      "value": "CH1",
+      "mpn": "2011-1X02G00SB",
+      "lcsc_id": "C49569625",
+      "hide_ref": true
+    },
+    {
+      "ref": "C2",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663"
+    },
+    {
+      "ref": "R9",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "100k",
+      "mpn": "RT0603BRB07100KL",
+      "lcsc_id": "C860056"
+    },
+    {
+      "ref": "C24",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "1u",
+      "mpn": "CL21B105KBFNNNE",
+      "lcsc_id": "C28323",
+      "hide_ref": true
+    },
+    {
+      "ref": "R8",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "10k",
+      "mpn": "RT0603BRB0710KL",
+      "lcsc_id": "C860067"
+    },
+    {
+      "ref": "J5",
+      "lib_id": "SG:Header_5",
+      "footprint": "SG:PinHeader_1x05_P2.54mm_Vertical",
+      "value": "SWD",
+      "mpn": "2011-1X05G00SB",
+      "lcsc_id": "C49569628",
+      "hide_ref": true
+    },
+    {
+      "ref": "TP9",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "D2",
+      "lib_id": "SG:TVS",
+      "footprint": "SG:D_SOD-882",
+      "value": "PESD5V0",
+      "mpn": "PESD5V0S1UL,315",
+      "lcsc_id": "C85402"
+    },
+    {
+      "ref": "C15",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "U6",
+      "lib_id": "SG:INA226AIDGSR",
+      "footprint": "SG:TSSOP-10_3x3mm_P0.5mm",
+      "value": "INA226AIDGSR",
+      "mpn": "INA226AIDGSR",
+      "lcsc_id": "C49851"
+    },
+    {
+      "ref": "R10",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "12k",
+      "mpn": "RT0603BRB0712KL",
+      "lcsc_id": "C860098"
+    },
+    {
+      "ref": "D5",
+      "lib_id": "SG:TVS",
+      "footprint": "SG:D_SOD-882",
+      "value": "PESD5V0",
+      "mpn": "PESD5V0S1UL,315",
+      "lcsc_id": "C85402",
+      "hide_ref": true
+    },
+    {
+      "ref": "U10",
+      "lib_id": "SG:AP2112K-3.3TRG1",
+      "footprint": "SG:SOT-23-5",
+      "value": "AP2112K-3.3TRG1",
+      "mpn": "AP2112K-3.3TRG1",
+      "lcsc_id": "C51118"
+    },
+    {
+      "ref": "U4",
+      "lib_id": "SG:ADG704BRMZ-REEL7",
+      "footprint": "SG:MSOP-10_3x3mm_P0.5mm",
+      "value": "ADG704BRMZ-REEL7",
+      "mpn": "ADG704BRMZ-REEL7",
+      "lcsc_id": "C13600"
+    },
+    {
+      "ref": "C1",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663"
+    },
+    {
+      "ref": "FB2",
+      "lib_id": "SG:Ferrite",
+      "footprint": "SG:L_0603_1608Metric",
+      "value": "600R@100M",
+      "mpn": "BLM18BD601SN1D",
+      "lcsc_id": "C88976"
+    },
+    {
+      "ref": "R14",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "100k",
+      "mpn": "RT0603BRB07100KL",
+      "lcsc_id": "C860056",
+      "hide_ref": true
+    },
+    {
+      "ref": "R6",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "100k",
+      "mpn": "RT0603BRB07100KL",
+      "lcsc_id": "C860056"
+    },
+    {
+      "ref": "TP4",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "C29",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "U5",
+      "lib_id": "SG:MCP4728-E_UN",
+      "footprint": "SG:MSOP-10_3x3mm_P0.5mm",
+      "value": "MCP4728-E/UN",
+      "mpn": "MCP4728-E/UN",
+      "lcsc_id": "C108207"
+    },
+    {
+      "ref": "D7",
+      "lib_id": "SG:TVS",
+      "footprint": "SG:D_SOD-882",
+      "value": "PESD5V0",
+      "mpn": "PESD5V0S1UL,315",
+      "lcsc_id": "C85402",
+      "hide_ref": true
+    },
+    {
+      "ref": "C19",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "4.7u",
+      "mpn": "CL21B475KAFNNNE",
+      "lcsc_id": "C98195",
+      "hide_ref": true
+    },
+    {
+      "ref": "C4",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663"
+    },
+    {
+      "ref": "R24",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "5k1",
+      "mpn": "0603WAF5101T5E",
+      "lcsc_id": "C23186",
+      "hide_ref": true
+    },
+    {
+      "ref": "C21",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "10n",
+      "mpn": "0603B103K500NT",
+      "lcsc_id": "C57112",
+      "hide_ref": true
+    },
+    {
+      "ref": "C32",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "1u",
+      "mpn": "CL21B105KBFNNNE",
+      "lcsc_id": "C28323",
+      "hide_ref": true
+    },
+    {
+      "ref": "R11",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "10k",
+      "mpn": "RT0603BRB0710KL",
+      "lcsc_id": "C860067"
+    },
+    {
+      "ref": "C5",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "C31",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "1u",
+      "mpn": "CL21B105KBFNNNE",
+      "lcsc_id": "C28323",
+      "hide_ref": true
+    },
+    {
+      "ref": "C34",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "R25",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "5k1",
+      "mpn": "0603WAF5101T5E",
+      "lcsc_id": "C23186",
+      "hide_ref": true
+    },
+    {
+      "ref": "TP8",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "R23",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "4k7",
+      "mpn": "0603WAF4701T5E",
+      "lcsc_id": "C23162",
+      "hide_ref": true
+    },
+    {
+      "ref": "C7",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "10n",
+      "mpn": "0603B103K500NT",
+      "lcsc_id": "C57112",
+      "hide_ref": true
+    },
+    {
+      "ref": "R7",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "12k",
+      "mpn": "RT0603BRB0712KL",
+      "lcsc_id": "C860098"
+    },
+    {
+      "ref": "C27",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "1u",
+      "mpn": "CL21B105KBFNNNE",
+      "lcsc_id": "C28323",
+      "hide_ref": true
+    },
+    {
+      "ref": "TP2",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "TP5",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "D3",
+      "lib_id": "SG:TVS",
+      "footprint": "SG:D_SOD-882",
+      "value": "PESD5V0",
+      "mpn": "PESD5V0S1UL,315",
+      "lcsc_id": "C85402"
+    },
+    {
+      "ref": "TP3",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "C10",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "C26",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "D6",
+      "lib_id": "SG:TVS",
+      "footprint": "SG:D_SOD-882",
+      "value": "PESD5V0",
+      "mpn": "PESD5V0S1UL,315",
+      "lcsc_id": "C85402",
+      "hide_ref": true
+    },
+    {
+      "ref": "R12",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "100k",
+      "mpn": "RT0603BRB07100KL",
+      "lcsc_id": "C860056"
+    },
+    {
+      "ref": "U1",
+      "lib_id": "SG:STM32G474RET6",
+      "footprint": "SG:LQFP-64_10x10mm_P0.5mm",
+      "value": "STM32G474RET6",
+      "mpn": "STM32G474RET6",
+      "lcsc_id": "C521608"
+    },
+    {
+      "ref": "J6",
+      "lib_id": "SG:Header_2",
+      "footprint": "SG:PinHeader_1x02_P2.54mm_Vertical",
+      "value": "BOOT",
+      "mpn": "2011-1X02G00SB",
+      "lcsc_id": "C49569625",
+      "hide_ref": true
+    },
+    {
+      "ref": "C18",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "C16",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "U8",
+      "lib_id": "SG:MB85RC256VPNF-G-AMERE2",
+      "footprint": "SG:SOIC-8_3.9x4.9mm_P1.27mm",
+      "value": "MB85RC256VPNF-G",
+      "mpn": "MB85RC256VPNF-G-AMERE2",
+      "lcsc_id": "C45273903"
+    },
+    {
+      "ref": "C23",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "C14",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "4.7u",
+      "mpn": "CL21B475KAFNNNE",
+      "lcsc_id": "C98195",
+      "hide_ref": true
+    },
+    {
+      "ref": "R27",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "10k",
+      "mpn": "RT0603BRB0710KL",
+      "lcsc_id": "C860067",
+      "hide_ref": true
+    },
+    {
+      "ref": "R17",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "1R2",
+      "mpn": "FRC0603F1R20TS",
+      "lcsc_id": "C2930141",
+      "hide_ref": true
+    },
+    {
+      "ref": "TP6",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "J8",
+      "lib_id": "SG:Header_5",
+      "footprint": "SG:PinHeader_1x05_P2.54mm_Vertical",
+      "value": "DAC OUT",
+      "mpn": "2011-1X05G00SB",
+      "lcsc_id": "C49569628",
+      "hide_ref": true
+    },
+    {
+      "ref": "TP10",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "C25",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "R4",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "12k",
+      "mpn": "RT0603BRB0712KL",
+      "lcsc_id": "C860098"
+    },
+    {
+      "ref": "C28",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    },
+    {
+      "ref": "D4",
+      "lib_id": "SG:TVS",
+      "footprint": "SG:D_SOD-882",
+      "value": "PESD5V0",
+      "mpn": "PESD5V0S1UL,315",
+      "lcsc_id": "C85402"
+    },
+    {
+      "ref": "TP1",
+      "lib_id": "SG:Probe",
+      "footprint": "SG:TestPoint_Pad_D1.5mm",
+      "value": "Probe",
+      "in_bom": false,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "hide_ref": true
+    },
+    {
+      "ref": "J9",
+      "lib_id": "SG:USB_C_16",
+      "footprint": "SG:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "value": "USB-C FS",
+      "mpn": "TYPE-C-31-M-12",
+      "lcsc_id": "C165948",
+      "hide_ref": true
+    },
+    {
+      "ref": "F1",
+      "lib_id": "SG:PTC",
+      "footprint": "SG:Fuse_1206_3216Metric",
+      "value": "500mA",
+      "mpn": "1206L050YR",
+      "lcsc_id": "C163512"
+    },
+    {
+      "ref": "R13",
+      "lib_id": "SG:R",
+      "footprint": "SG:R_0603_1608Metric",
+      "value": "100k",
+      "mpn": "RT0603BRB07100KL",
+      "lcsc_id": "C860056",
+      "hide_ref": true
+    },
+    {
+      "ref": "C22",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0805_2012Metric",
+      "value": "1u",
+      "mpn": "CL21B105KBFNNNE",
+      "lcsc_id": "C28323",
+      "hide_ref": true
+    },
+    {
+      "ref": "C20",
+      "lib_id": "SG:C",
+      "footprint": "SG:C_0603_1608Metric",
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "lcsc_id": "C14663",
+      "hide_ref": true
+    }
+  ],
+  "nets": [
+    {
+      "name": "/3V3",
+      "pins": [
+        "C10.1",
+        "C15.1",
+        "C16.1",
+        "C17.1",
+        "C18.1",
+        "C19.1",
+        "C21.1",
+        "C22.1",
+        "C23.1",
+        "C24.1",
+        "C25.1",
+        "C26.1",
+        "C27.1",
+        "C28.1",
+        "C29.1",
+        "C30.1",
+        "FB1.2",
+        "J5.1",
+        "J6.1",
+        "R18.1",
+        "R20.1",
+        "R22.1",
+        "R23.1",
+        "R27.1",
+        "TP7.1",
+        "U1.1",
+        "U1.16",
+        "U1.28",
+        "U1.29",
+        "U1.32",
+        "U1.48",
+        "U1.64",
+        "U2.13",
+        "U5.1",
+        "U6.6",
+        "U7.5",
+        "U8.8"
+      ]
+    },
+    {
+      "name": "/AIN0",
+      "pins": [
+        "C7.1",
+        "R15.2",
+        "TP5.1",
+        "U2.11"
+      ]
+    },
+    {
+      "name": "/AIN1",
+      "pins": [
+        "C8.1",
+        "R16.2",
+        "U2.10"
+      ]
+    },
+    {
+      "name": "/AVDD",
+      "pins": [
+        "C12.1",
+        "C33.1",
+        "C5.1",
+        "C6.1",
+        "C9.1",
+        "FB2.2",
+        "TP10.1",
+        "U2.12",
+        "U3.2",
+        "U4.5",
+        "U4.6",
+        "U9.5"
+      ]
+    },
+    {
+      "name": "/BOOT0",
+      "pins": [
+        "J6.2",
+        "R21.1",
+        "U1.61"
+      ]
+    },
+    {
+      "name": "/BUF",
+      "pins": [
+        "R15.1",
+        "U9.1",
+        "U9.4"
+      ]
+    },
+    {
+      "name": "/CC1",
+      "pins": [
+        "D5.1",
+        "J9.A5",
+        "R24.1"
+      ]
+    },
+    {
+      "name": "/CC2",
+      "pins": [
+        "D6.1",
+        "J9.B5",
+        "R25.1"
+      ]
+    },
+    {
+      "name": "/CH1",
+      "pins": [
+        "D1.1",
+        "J1.1",
+        "R1.1"
+      ]
+    },
+    {
+      "name": "/CH2",
+      "pins": [
+        "D2.1",
+        "J2.1",
+        "R4.1"
+      ]
+    },
+    {
+      "name": "/CH3",
+      "pins": [
+        "D3.1",
+        "J3.1",
+        "R7.1"
+      ]
+    },
+    {
+      "name": "/CH4",
+      "pins": [
+        "D4.1",
+        "J4.1",
+        "R10.1"
+      ]
+    },
+    {
+      "name": "/CS_N",
+      "pins": [
+        "R18.2",
+        "U1.18",
+        "U2.2"
+      ]
+    },
+    {
+      "name": "/DAC_A",
+      "pins": [
+        "J8.1",
+        "R16.1",
+        "U5.6"
+      ]
+    },
+    {
+      "name": "/DAC_B",
+      "pins": [
+        "J8.2",
+        "U5.7"
+      ]
+    },
+    {
+      "name": "/DAC_C",
+      "pins": [
+        "J8.3",
+        "U5.8"
+      ]
+    },
+    {
+      "name": "/DAC_D",
+      "pins": [
+        "J8.4",
+        "U5.9"
+      ]
+    },
+    {
+      "name": "/DIV1",
+      "pins": [
+        "C1.1",
+        "R1.2",
+        "R2.1",
+        "R3.2",
+        "TP1.1",
+        "U4.2"
+      ]
+    },
+    {
+      "name": "/DIV2",
+      "pins": [
+        "C2.1",
+        "R4.2",
+        "R5.1",
+        "R6.2",
+        "TP2.1",
+        "U4.9"
+      ]
+    },
+    {
+      "name": "/DIV3",
+      "pins": [
+        "C3.1",
+        "R7.2",
+        "R8.1",
+        "R9.2",
+        "TP3.1",
+        "U4.4"
+      ]
+    },
+    {
+      "name": "/DIV4",
+      "pins": [
+        "C4.1",
+        "R10.2",
+        "R11.1",
+        "R12.2",
+        "TP4.1",
+        "U4.7"
+      ]
+    },
+    {
+      "name": "/DRDY",
+      "pins": [
+        "U1.23",
+        "U2.14"
+      ]
+    },
+    {
+      "name": "/ESR",
+      "pins": [
+        "C14.1",
+        "R17.2"
+      ]
+    },
+    {
+      "name": "/FUSED",
+      "pins": [
+        "F1.2",
+        "R26.1",
+        "U6.10"
+      ]
+    },
+    {
+      "name": "/GND",
+      "pins": [
+        "C1.2",
+        "C10.2",
+        "C11.2",
+        "C12.2",
+        "C13.2",
+        "C14.2",
+        "C15.2",
+        "C16.2",
+        "C17.2",
+        "C18.2",
+        "C19.2",
+        "C2.2",
+        "C20.2",
+        "C21.2",
+        "C22.2",
+        "C23.2",
+        "C24.2",
+        "C25.2",
+        "C26.2",
+        "C27.2",
+        "C28.2",
+        "C29.2",
+        "C3.2",
+        "C30.2",
+        "C31.2",
+        "C32.2",
+        "C33.2",
+        "C34.2",
+        "C4.2",
+        "C5.2",
+        "C6.2",
+        "C7.2",
+        "C8.2",
+        "C9.2",
+        "D1.2",
+        "D2.2",
+        "D3.2",
+        "D4.2",
+        "D5.2",
+        "D6.2",
+        "D7.2",
+        "D8.2",
+        "J1.2",
+        "J2.2",
+        "J3.2",
+        "J4.2",
+        "J5.3",
+        "J7.2",
+        "J8.5",
+        "J9.A1",
+        "J9.A12",
+        "J9.B1",
+        "J9.B12",
+        "J9.SH",
+        "R11.2",
+        "R13.2",
+        "R14.2",
+        "R2.2",
+        "R21.2",
+        "R24.2",
+        "R25.2",
+        "R5.2",
+        "R8.2",
+        "TP8.1",
+        "U1.15",
+        "U1.27",
+        "U1.31",
+        "U1.47",
+        "U1.63",
+        "U10.2",
+        "U2.3",
+        "U2.4",
+        "U2.5",
+        "U2.6",
+        "U2.7",
+        "U2.8",
+        "U3.4",
+        "U4.3",
+        "U5.10",
+        "U5.4",
+        "U6.1",
+        "U6.2",
+        "U6.7",
+        "U7.2",
+        "U7.7",
+        "U7.8",
+        "U7.9",
+        "U8.1",
+        "U8.2",
+        "U8.3",
+        "U8.4",
+        "U8.7",
+        "U9.2"
+      ]
+    },
+    {
+      "name": "/MISO",
+      "pins": [
+        "U1.20",
+        "U2.15"
+      ]
+    },
+    {
+      "name": "/MOSI",
+      "pins": [
+        "U1.21",
+        "U2.16"
+      ]
+    },
+    {
+      "name": "/MUX",
+      "pins": [
+        "U4.8",
+        "U9.3"
+      ]
+    },
+    {
+      "name": "/NR",
+      "pins": [
+        "C13.1",
+        "U3.5"
+      ]
+    },
+    {
+      "name": "/NRST",
+      "pins": [
+        "C20.1",
+        "J5.5",
+        "J7.1",
+        "R20.2",
+        "U1.7"
+      ]
+    },
+    {
+      "name": "/REF2V5",
+      "pins": [
+        "C11.1",
+        "R12.1",
+        "R17.1",
+        "R3.1",
+        "R6.1",
+        "R9.1",
+        "TP6.1",
+        "U2.9",
+        "U3.6"
+      ]
+    },
+    {
+      "name": "/REG",
+      "pins": [
+        "C32.1",
+        "FB1.1",
+        "FB2.1",
+        "U10.5"
+      ]
+    },
+    {
+      "name": "/SCL",
+      "pins": [
+        "R22.2",
+        "U1.40",
+        "U5.2",
+        "U6.5",
+        "U7.4",
+        "U8.6"
+      ]
+    },
+    {
+      "name": "/SCLK",
+      "pins": [
+        "R19.2",
+        "U2.1"
+      ]
+    },
+    {
+      "name": "/SDA",
+      "pins": [
+        "R23.2",
+        "U1.41",
+        "U5.3",
+        "U6.4",
+        "U7.1",
+        "U8.5"
+      ]
+    },
+    {
+      "name": "/SEL0",
+      "pins": [
+        "R13.1",
+        "U1.8",
+        "U4.1"
+      ]
+    },
+    {
+      "name": "/SEL1",
+      "pins": [
+        "R14.1",
+        "U1.9",
+        "U4.10"
+      ]
+    },
+    {
+      "name": "/SHT_RST",
+      "pins": [
+        "R27.2",
+        "U7.6"
+      ]
+    },
+    {
+      "name": "/SPI_CLK",
+      "pins": [
+        "R19.1",
+        "U1.19"
+      ]
+    },
+    {
+      "name": "/SWCLK",
+      "pins": [
+        "J5.4",
+        "U1.50"
+      ]
+    },
+    {
+      "name": "/SWDIO",
+      "pins": [
+        "J5.2",
+        "U1.49"
+      ]
+    },
+    {
+      "name": "/USB_DM",
+      "pins": [
+        "D8.3",
+        "D8.4",
+        "J9.A7",
+        "J9.B7",
+        "U1.45"
+      ]
+    },
+    {
+      "name": "/USB_DP",
+      "pins": [
+        "D8.1",
+        "D8.6",
+        "J9.A6",
+        "J9.B6",
+        "U1.46"
+      ]
+    },
+    {
+      "name": "/V5",
+      "pins": [
+        "C31.1",
+        "R26.2",
+        "TP9.1",
+        "U10.1",
+        "U10.3",
+        "U6.8",
+        "U6.9"
+      ]
+    },
+    {
+      "name": "/VBUS",
+      "pins": [
+        "C34.1",
+        "D7.1",
+        "D8.5",
+        "F1.1",
+        "J9.A4",
+        "J9.A9",
+        "J9.B4",
+        "J9.B9"
+      ]
+    }
+  ],
+  "wires": [],
+  "texts": [],
+  "constraints": [],
+  "rules": {
+    "clearanceMm": 0.16,
+    "edgeClearanceMm": 0.5,
+    "viaDrillMm": 0.3,
+    "viaDiameterMm": 0.6,
+    "trackWidthMm": 0.18,
+    "minTrackWidthMm": 0.15,
+    "holeClearanceMm": 0.25,
+    "holeToHoleMm": 0.5,
+    "silkClearanceMm": 0.15,
+    "silkTextHeightMm": 0.8,
+    "silkWidthMm": 0.125,
+    "minDrillMm": 0.3,
+    "minAnnularRingMm": 0.15
+  },
+  "netClasses": [
+    {
+      "name": "Supply",
+      "nets": [
+        "/VBUS",
+        "/REG",
+        "/V5",
+        "/FUSED",
+        "/3V3",
+        "/AVDD"
+      ],
+      "traceWidthMm": 0.4,
+      "clearanceMm": 0.16,
+      "diffGapMm": 0.18,
+      "diffWidthMm": 0.18,
+      "diffViaGapMm": 0.25,
+      "via": {
+        "diameterMm": 0.6,
+        "drillMm": 0.3
+      },
+      "microvia": {
+        "diameterMm": 0.3,
+        "drillMm": 0.1
+      }
+    }
+  ],
+  "outline": {
+    "kind": "polygon",
+    "params": {
+      "width": 100.0,
+      "height": 80.0,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          0.0
+        ],
+        [
+          100.0,
+          80.0
+        ],
+        [
+          0.0,
+          80.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "placeMode": "poly",
+    "widthMm": 100.0,
+    "heightMm": 80.0
+  },
+  "importNoConnects": {
+    "read": "cross",
+    "at": "2026-12-24T16:52:28+00:00"
+  },
+  "stackup": {
+    "layers": 4,
+    "thicknessMm": 1.6,
+    "copperOz": 1.0,
+    "material": "FR4",
+    "er": 4.5,
+    "lossTangent": 0.02,
+    "adoptedFrom": "board"
+  },
+  "importedSheet": {
+    "fingerprint": "2bb8b91ab16db66295b3b3be684067fee579b93a",
+    "adoptedAt": "2026-12-24T16:52:28+00:00"
+  }
+}

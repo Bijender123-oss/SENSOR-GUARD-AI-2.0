@@ -1,0 +1,65 @@
+LQFP64 pin,Port or supply,Connected net,Configuration
+1,VBAT,3V3,Battery domain supplied by VDD
+2,PC13,NC,"Unused, no external connection"
+3,PC14,NC,"Unused, no external connection"
+4,PC15,NC,"Unused, no external connection"
+5,PF0,NC,"Unused, no external connection"
+6,PF1,NC,"Unused, no external connection"
+7,PG10/NRST,NRST,"NRST default, active low, reserve PG10"
+8,PC0,SEL0,"GPIO out, low address bit"
+9,PC1,SEL1,"GPIO out, high address bit"
+10,PC2,NC,"Unused, no external connection"
+11,PC3,NC,"Unused, no external connection"
+12,PA0,NC,"Unused, no external connection"
+13,PA1,NC,"Unused, no external connection"
+14,PA2,NC,"Unused, no external connection"
+15,VSS,GND,Supply return
+16,VDD,3V3,Digital supply
+17,PA3,NC,"Unused, no external connection"
+18,PA4,CS_N,"GPIO out, active low ADC select. Initialize high"
+19,PA5,SPI_CLK,AF5 SPI1 clock through R19
+20,PA6,MISO,AF5 SPI1 MISO
+21,PA7,MOSI,AF5 SPI1 MOSI
+22,PC4,NC,"Unused, no external connection"
+23,PC5,DRDY,"EXTI5 falling edge, active low data ready"
+24,PB0,NC,"Unused, no external connection"
+25,PB1,NC,"Unused, no external connection"
+26,PB2,NC,"Unused, no external connection"
+27,VSSA,GND,Supply return
+28,VREF+,3V3,MCU reference tied to VDDA
+29,VDDA,3V3,MCU analog supply
+30,PB10,NC,"Unused, no external connection"
+31,VSS,GND,Supply return
+32,VDD,3V3,Digital supply
+33,PB11,NC,"Unused, no external connection"
+34,PB12,NC,"Unused, no external connection"
+35,PB13,NC,"Unused, no external connection"
+36,PB14,NC,"Unused, no external connection"
+37,PB15,NC,"Unused, no external connection"
+38,PC6,NC,"Unused, no external connection"
+39,PC7,NC,"Unused, no external connection"
+40,PC8,SCL,"AF8 I2C3 clock, open drain"
+41,PC9,SDA,"AF8 I2C3 data, open drain"
+42,PA8,NC,"Unused, no external connection"
+43,PA9,NC,"Unused, no external connection"
+44,PA10,NC,"Unused, no external connection"
+45,PA11,USB_DM,USB FS DM dedicated function
+46,PA12,USB_DP,USB FS DP dedicated function
+47,VSS,GND,Supply return
+48,VDD,3V3,Digital supply
+49,PA13,SWDIO,AF0 SWDIO JTMS
+50,PA14,SWCLK,AF0 SWCLK JTCK
+51,PA15,NC,"Unused, no external connection"
+52,PC10,NC,"Unused, no external connection"
+53,PC11,NC,"Unused, no external connection"
+54,PC12,NC,"Unused, no external connection"
+55,PD2,NC,"Unused, no external connection"
+56,PB3,NC,"Unused, no external connection"
+57,PB4,NC,"Unused, no external connection"
+58,PB5,NC,"Unused, no external connection"
+59,PB6,NC,"Unused, no external connection"
+60,PB7,NC,"Unused, no external connection"
+61,PB8/BOOT0,BOOT0,"BOOT0 strap, normal low"
+62,PB9,NC,"Unused, no external connection"
+63,VSS,GND,Supply return
+64,VDD,3V3,Digital supply

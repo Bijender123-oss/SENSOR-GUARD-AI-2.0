@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SG") (type "KiCad") (uri "${KIPRJMOD}/SG.pretty") (options "") (descr "Sensor Guard PCB lands"))
+)

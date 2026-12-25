@@ -1,0 +1,498 @@
+{
+  "note": "Models added to this copy. Footprint-derived shapes are visual estimates. Check dimensions against the manufacturer's drawing before mechanical use.",
+  "files": {
+    "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c.step": {
+      "source": "kicad-library",
+      "label": "C_0805_2012Metric (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "C12",
+        "C13",
+        "C33",
+        "C24",
+        "C19",
+        "C32",
+        "C31",
+        "C27",
+        "C14",
+        "C22"
+      ]
+    },
+    "b0136ad7160588d2f5dac8c85da84a35646db656b5bc54bbb873b6b548eedbb3.step": {
+      "source": "kicad-library",
+      "label": "L_0603_1608Metric (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "b0136ad7160588d2f5dac8c85da84a35646db656b5bc54bbb873b6b548eedbb3",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "FB1",
+        "FB2"
+      ]
+    },
+    "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41.step": {
+      "source": "kicad-library",
+      "label": "PinHeader_1x02_P2.54mm_Vertical (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "J3",
+        "J7",
+        "J2",
+        "J4",
+        "J1",
+        "J6"
+      ]
+    },
+    "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7.step": {
+      "source": "kicad-library",
+      "label": "SOT-23-5 (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "U9",
+        "U10"
+      ]
+    },
+    "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861.step": {
+      "source": "kicad-library",
+      "label": "R_0603_1608Metric (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "R22",
+        "R5",
+        "R1",
+        "R2",
+        "R15",
+        "R16",
+        "R21",
+        "R3",
+        "R20",
+        "R19",
+        "R18",
+        "R9",
+        "R8",
+        "R10",
+        "R14",
+        "R6",
+        "R24",
+        "R11",
+        "R25",
+        "R23",
+        "R7",
+        "R12",
+        "R27",
+        "R17",
+        "R4",
+        "R13"
+      ]
+    },
+    "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc.step": {
+      "source": "kicad-library",
+      "label": "R_1206_3216Metric (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "R26"
+      ]
+    },
+    "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1.step": {
+      "source": "kicad-library",
+      "label": "C_0603_1608Metric (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "C6",
+        "C11",
+        "C8",
+        "C3",
+        "C17",
+        "C9",
+        "C30",
+        "C2",
+        "C15",
+        "C1",
+        "C29",
+        "C4",
+        "C21",
+        "C5",
+        "C34",
+        "C7",
+        "C10",
+        "C26",
+        "C18",
+        "C16",
+        "C23",
+        "C25",
+        "C28",
+        "C20"
+      ]
+    },
+    "914cd301aa2efff54a7c18fe40fe21c25b277d6109b6cb10afb266387128ddd0.step": {
+      "source": "kicad-library",
+      "label": "DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_DFN_QFN.3dshapes/DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "914cd301aa2efff54a7c18fe40fe21c25b277d6109b6cb10afb266387128ddd0",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "U7"
+      ]
+    },
+    "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635.step": {
+      "source": "kicad-library",
+      "label": "SOT-23-6 (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "D8"
+      ]
+    },
+    "b109a9e50feebcf8bae5a230cf805dc06e2eb2b9d976f1922b195c16710c5415.step": {
+      "source": "kicad-library",
+      "label": "D_SOD-882 (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Diode_SMD.3dshapes/D_SOD-882.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "b109a9e50feebcf8bae5a230cf805dc06e2eb2b9d976f1922b195c16710c5415",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "D1",
+        "D2",
+        "D5",
+        "D7",
+        "D3",
+        "D6",
+        "D4"
+      ]
+    },
+    "6ad5e98224d02a427d9a6b929a28dbc158b9925fba5adec12db05079f1016948.step": {
+      "source": "kicad-library",
+      "label": "TSSOP-16_4.4x5mm_P0.65mm (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "6ad5e98224d02a427d9a6b929a28dbc158b9925fba5adec12db05079f1016948",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "U2"
+      ]
+    },
+    "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a.step": {
+      "source": "kicad-library",
+      "label": "SOIC-8_3.9x4.9mm_P1.27mm (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "U3",
+        "U8"
+      ]
+    },
+    "f03b716e453f6d4f2a111a227c671d96f92708e72a5a663cd4889296d021f4c3.step": {
+      "source": "kicad-library",
+      "label": "PinHeader_1x05_P2.54mm_Vertical (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "f03b716e453f6d4f2a111a227c671d96f92708e72a5a663cd4889296d021f4c3",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "J5",
+        "J8"
+      ]
+    },
+    "39602ed75f3c6c524a0e4bab680480a2804b32aa5aa5eb0d979f088f4fb9c652.step": {
+      "source": "kicad-library",
+      "label": "TSSOP-10_3x3mm_P0.5mm (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_SO.3dshapes/TSSOP-10_3x3mm_P0.5mm.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "39602ed75f3c6c524a0e4bab680480a2804b32aa5aa5eb0d979f088f4fb9c652",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "U6"
+      ]
+    },
+    "b8f88eac3ce221c2ccb0b5048f9ad49c2ef4af148f8ae50c4e232e357683f547.step": {
+      "source": "kicad-library",
+      "label": "MSOP-10_3x3mm_P0.5mm (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "b8f88eac3ce221c2ccb0b5048f9ad49c2ef4af148f8ae50c4e232e357683f547",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "U4",
+        "U5"
+      ]
+    },
+    "b0c827bc5c05552175d28affe44a5bd2ab45c9c36efff6ff07a74cc449b13db4.step": {
+      "source": "kicad-library",
+      "label": "LQFP-64_10x10mm_P0.5mm (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_QFP.3dshapes/LQFP-64_10x10mm_P0.5mm.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "b0c827bc5c05552175d28affe44a5bd2ab45c9c36efff6ff07a74cc449b13db4",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "U1"
+      ]
+    },
+    "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0.step": {
+      "source": "kicad-library",
+      "label": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "J9"
+      ]
+    },
+    "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203.step": {
+      "source": "kicad-library",
+      "label": "Fuse_1206_3216Metric (KiCad library)",
+      "licence": {
+        "kind": "kicad-library",
+        "license": "CC-BY-SA-4.0 with the KiCad libraries exception",
+        "licenseUrl": "https://www.kicad.org/libraries/license/",
+        "attribution": "KiCad Libraries Team and the authors credited in the file's header",
+        "sourceUrl": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Fuse.3dshapes/Fuse_1206_3216Metric.step",
+        "version": "KiCad 10.0.8 library",
+        "sha256": "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203",
+        "notice": "A KiCad library model under CC-BY-SA 4.0 with KiCad's design exception: boards and products made with it, and the files generated from them, are not bound by the licence. The model file itself stays CC-BY-SA 4.0: keep this credit and licence with it if you share the file.",
+        "licenceText": "### KiCad Libraries License\n\nThe KiCad libraries are licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:\n\n---------\n\n_To the extent that the creation of electronic designs that use 'Licensed Material' can be considered to be 'Adapted Material', then the copyright holder waives article 3 of the license with respect to these designs and any generated files which use data provided as part of the 'Licensed Material'._\n\n---------\n\nYou can read more about KiCad library licensing [here](http://kicad-pcb.org/libraries/license).\n\n**What does this mean?**\n\nKiCad libraries are licensed in such a way to ensure free use of library data for commercial, closed, and non-commercial projects without restriction. KiCad does not wish to exert any control over designs produced using the library data, or force users to reveal proprietary information contained in their designs. Neither do we wish to force users to attribute the KiCad libraries _within their design_.\n\nUse of the library data in a project does not (by itself) require that the design or any files generated from the design are licensed under the CC-BY-SA 4.0 License. You are free to use the library data in your own projects without the obligation to share your project files under this or any other license agreement.\n\nHowever, if you wish to redistribute the KiCad libraries, or parts thereof (including in modified form) as a collection then the exception above does not apply. Redistributed library collections must be shared under the same license agreement. Under these circumstances, the libraries must also retain attribution information, including the license documents which are distributed with the library files.\n\n----------------------\n\n**Warranty**\n\nThe KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.\n\nThe KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!\n\n"
+      },
+      "refs": [
+        "F1"
+      ]
+    }
+  },
+  "requiresKiCadLibrary": {},
+  "repairedLocalLinks": {
+    "C12": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "FB1": "(model \"${KIPRJMOD}/SG.3dshapes/L_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J3": "(model \"${KIPRJMOD}/SG.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C13": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J7": "(model \"${KIPRJMOD}/SG.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U9": "(model \"${KIPRJMOD}/SG.3dshapes/SOT-23-5.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R22": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R26": "(model \"${KIPRJMOD}/SG.3dshapes/R_1206_3216Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J2": "(model \"${KIPRJMOD}/SG.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C6": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R5": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U7": "(model \"${KIPRJMOD}/SG.3dshapes/Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R1": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C11": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C8": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R2": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R15": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R16": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "D8": "(model \"${KIPRJMOD}/SG.3dshapes/SOT-23-6.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C3": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R21": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R3": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R20": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R19": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C17": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C33": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C9": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R18": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J4": "(model \"${KIPRJMOD}/SG.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "D1": "(model \"${KIPRJMOD}/SG.3dshapes/D_SOD-882.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U2": "(model \"${KIPRJMOD}/SG.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C30": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U3": "(model \"${KIPRJMOD}/SG.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J1": "(model \"${KIPRJMOD}/SG.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C2": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R9": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C24": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R8": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J5": "(model \"${KIPRJMOD}/SG.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "D2": "(model \"${KIPRJMOD}/SG.3dshapes/D_SOD-882.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C15": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U6": "(model \"${KIPRJMOD}/SG.3dshapes/TSSOP-10_3x3mm_P0.5mm.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R10": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "D5": "(model \"${KIPRJMOD}/SG.3dshapes/D_SOD-882.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U10": "(model \"${KIPRJMOD}/SG.3dshapes/SOT-23-5.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U4": "(model \"${KIPRJMOD}/SG.3dshapes/MSOP-10_3x3mm_P0.5mm.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C1": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "FB2": "(model \"${KIPRJMOD}/SG.3dshapes/L_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R14": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R6": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C29": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U5": "(model \"${KIPRJMOD}/SG.3dshapes/MSOP-10_3x3mm_P0.5mm.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "D7": "(model \"${KIPRJMOD}/SG.3dshapes/D_SOD-882.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C19": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C4": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R24": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C21": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C32": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R11": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C5": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C31": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C34": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R25": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R23": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C7": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R7": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C27": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "D3": "(model \"${KIPRJMOD}/SG.3dshapes/D_SOD-882.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C10": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C26": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "D6": "(model \"${KIPRJMOD}/SG.3dshapes/D_SOD-882.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R12": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U1": "(model \"${KIPRJMOD}/SG.3dshapes/LQFP-64_10x10mm_P0.5mm.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J6": "(model \"${KIPRJMOD}/SG.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C18": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C16": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "U8": "(model \"${KIPRJMOD}/SG.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C23": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C14": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R27": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R17": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J8": "(model \"${KIPRJMOD}/SG.3dshapes/PinHeader_1x05_P2.54mm_Vertical.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C25": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R4": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C28": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "D4": "(model \"${KIPRJMOD}/SG.3dshapes/D_SOD-882.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "J9": "(model \"${KIPRJMOD}/SG.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "F1": "(model \"${KIPRJMOD}/SG.3dshapes/Fuse_1206_3216Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "R13": "(model \"${KIPRJMOD}/SG.3dshapes/R_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C22": "(model \"${KIPRJMOD}/SG.3dshapes/C_0805_2012Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)",
+    "C20": "(model \"${KIPRJMOD}/SG.3dshapes/C_0603_1608Metric.step\"\n\t\t\t(offset\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t\t(scale\n\t\t\t\t(xyz 1 1 1)\n\t\t\t)\n\t\t\t(rotate\n\t\t\t\t(xyz 0 0 0)\n\t\t\t)\n\t\t)"
+  },
+  "replacedPlaceholders": {},
+  "unlinked": {}
+}

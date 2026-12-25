@@ -1,0 +1,73 @@
+{
+  "schema": "heypcb.requirements.v1",
+  "goal": null,
+  "power": null,
+  "mcu": "STM32G474RET6",
+  "interfaces": [
+    "SPI"
+  ],
+  "actuators": [],
+  "sensors": [
+    "current sense"
+  ],
+  "envelopeMm": {
+    "width": 100.0,
+    "height": 80.0,
+    "fit": "about"
+  },
+  "boardShape": null,
+  "shapeNamed": null,
+  "droneClass": null,
+  "rotorsNamed": null,
+  "shapeSaid": null,
+  "envelopeSource": "the user wrote \"board outline: 100 \u00d7 80 mm\"",
+  "sizeGoal": null,
+  "containmentMm": null,
+  "mountingPatternMm": null,
+  "layers": 4,
+  "fab": null,
+  "hdi": null,
+  "fabPresetState": null,
+  "boardType": null,
+  "flex": null,
+  "budgetUsd": null,
+  "quantity": null,
+  "parts": null,
+  "notes": null,
+  "notesParts": [],
+  "confirmed": false,
+  "layoutRequested": false,
+  "pourRequested": false,
+  "pourRefused": false,
+  "copperDiscardApproved": false,
+  "replyUnits": null,
+  "boardKind": null,
+  "artworkReference": null,
+  "referenceProduct": null,
+  "referenceParts": null,
+  "referencePower": null,
+  "referenceDesign": null,
+  "derivedFields": {
+    "mcu": "read off the imported design's own symbol for U1",
+    "sensors": "read off the parts in the imported design"
+  },
+  "pictureLayout": null,
+  "pictureProduct": null,
+  "look": null,
+  "lookBasis": null,
+  "lookRetired": null,
+  "lookArtRefused": null,
+  "listEntryRemovals": {},
+  "sourceParts": null,
+  "briefChecklist": null,
+  "statedCurrents": [],
+  "inputVoltage": {
+    "minV": 5.0,
+    "maxV": 5.0,
+    "quote": "- USB-C 5V input"
+  },
+  "askedFields": [],
+  "declinedFields": [],
+  "questionCount": 0,
+  "updatedAt": "2026-12-24T16:52:28.857075+00:00"
+}

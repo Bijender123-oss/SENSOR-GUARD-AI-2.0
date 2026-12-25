@@ -1,0 +1,31 @@
+References,Qty per PCB,Value,Manufacturer,Manufacturer part number,LCSC,Land pattern,Stock snapshot,Unit USD,Line USD,Reference
+U1,1,STM32G474RET6,STMicroelectronics,STM32G474RET6,C521608,LQFP-64_10x10mm_P0.5mm,140,13.6488,13.6488,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588886250279612416
+U2,1,ADS1220IPWR,Texas Instruments,ADS1220IPWR,C48263,TSSOP-16_4.4x5mm_P0.65mm,16084,2.2309,2.2309,https://www.ti.com/cn/lit/ds/symlink/ads1220.pdf
+U3,1,REF5025IDR,Texas Instruments,REF5025IDR,C544535,SOIC-8_3.9x4.9mm_P1.27mm,2437,4.1634,4.1634,https://www.ti.com/lit/ds/symlink/ref50.pdf
+U4,1,ADG704BRMZ-REEL7,Analog Devices,ADG704BRMZ-REEL7,C13600,MSOP-10_3x3mm_P0.5mm,432,1.7211,1.7211,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586191802198069248
+U5,1,MCP4728-E/UN,Microchip Tech,MCP4728-E/UN,C108207,MSOP-10_3x3mm_P0.5mm,6786,2.3292,2.3292,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588882219837870080
+U6,1,INA226AIDGSR,Texas Instruments,INA226AIDGSR,C49851,TSSOP-10_3x3mm_P0.5mm,41718,0.7557,0.7557,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178928092590080
+U7,1,SHT31-DIS-B2.5kS,Sensirion,SHT31-DIS-B2.5kS,C80862,Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm,15701,4.5977,4.5977,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588881633809850368
+U8,1,MB85RC256VPNF-G,RAMXEED,MB85RC256VPNF-G-AMERE2,C45273903,SOIC-8_3.9x4.9mm_P1.27mm,1559,2.3489,2.3489,https://www.lcsc.com/datasheet/C45273903.pdf
+U9,1,OPA333AIDBVR,Texas Instruments,OPA333AIDBVR,C30878,SOT-23-5,2746,1.3162,1.3162,https://www.ti.com/cn/lit/gpn/opa333
+U10,1,AP2112K-3.3TRG1,Diodes Incorporated,AP2112K-3.3TRG1,C51118,SOT-23-5,12535,0.1724,0.1724,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588881290191360000
+D8,1,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,C7519,SOT-23-6,32269,0.1781,0.1781,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579714554416455680
+J9,1,USB-C FS,Korean Hroparts Elec,TYPE-C-31-M-12,C165948,USB_C_Receptacle_HRO_TYPE-C-31-M-12,367975,0.1872,0.1872,https://www.lcsc.com/datasheet/C165948.pdf
+D1 D2 D3 D4 D5 D6 D7,7,PESD5V0,Nexperia,"PESD5V0S1UL,315",C85402,D_SOD-882,376297,0.0232,0.1624,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586196293421314048
+F1,1,500mA,Littelfuse,1206L050YR,C163512,Fuse_1206_3216Metric,17942,0.0741,0.0741,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588909033121701888
+R26,1,100m,UNI ROYAL Uniroyal Elec,1206W4F100LT5E,C25334,R_1206_3216Metric,552267,0.0091,0.0091,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705901890404352
+FB1 FB2,2,600R@100M,Murata Electronics,BLM18BD601SN1D,C88976,L_0603_1608Metric,84649,0.0147,0.0294,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588933304422699008
+J1 J2 J3 J4 J6 J7,6,1x02 vertical 2.54 mm,OUPIIN,2011-1X02G00SB,C49569625,PinHeader_1x02_P2.54mm_Vertical,1800,0.0083,0.0498,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756406733944709120
+J5 J8,2,1x05 vertical 2.54 mm,OUPIIN,2011-1X05G00SB,C49569628,PinHeader_1x05_P2.54mm_Vertical,767,0.0241,0.0482,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756406743561572352
+R1 R4 R7 R10,4,12k,YAGEO,RT0603BRB0712KL,C860098,R_0603_1608Metric,7858,0.1494,0.5976,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755650147286437888
+R2 R5 R8 R11 R20 R21 R27,7,10k,YAGEO,RT0603BRB0710KL,C860067,R_0603_1608Metric,76250,0.1469,1.0283,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755650048015650816
+R3 R6 R9 R12 R13 R14,6,100k,YAGEO,RT0603BRB07100KL,C860056,R_0603_1608Metric,21290,0.1464,0.8784,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755650012582035456
+C1 C2 C3 C4 C5 C6 C9 C10 C11 C15 C16 C17 C18 C20 C23 C25 C26 C29 C30 C34 C28,21,100n,YAGEO,CC0603KRX7R9BB104,C14663,C_0603_1608Metric,50349394,0.0141,0.2961,https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf
+C12 C13 C22 C24 C27 C31 C32,7,1u,Samsung Electro-Mechanics,CL21B105KBFNNNE,C28323,C_0805_2012Metric,2117383,0.051,0.357,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B105KBFNNNE_C28323.pdf
+C14 C19 C33,3,4.7u,Samsung Electro Mechanics,CL21B475KAFNNNE,C98195,C_0805_2012Metric,275948,0.0525,0.1575,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178947474468864
+R17,1,1R2,FOJAN,FRC0603F1R20TS,C2930141,R_0603_1608Metric,36234,0.002,0.002,https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8763493519384158208
+R24 R25,2,5k1,UNI-ROYAL(Uniroyal Elec),0603WAF5101T5E,C23186,R_0603_1608Metric,23749760,0.0015,0.003,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186.pdf
+R18 R22 R23,3,4k7,UNI-ROYAL(Uniroyal Elec),0603WAF4701T5E,C23162,R_0603_1608Metric,19500720,0.0028,0.0084,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf
+R15 R16,2,100R,UNI-ROYAL(Uniroyal Elec),0603WAF1000T5E,C22775,R_0603_1608Metric,11248464,0.0026,0.0052,https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.pdf
+C7 C8 C21,3,10n,FH(Guangdong Fenghua Advanced Tech),0603B103K500NT,C57112,C_0603_1608Metric,5976362,0.0102,0.0306,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf
+R19,1,33R,UNI-ROYAL(Uniroyal Elec),0603WAF330JT5E,C23140,R_0603_1608Metric,5071564,0.0025,0.0025,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF330JT5E_C23140.pdf

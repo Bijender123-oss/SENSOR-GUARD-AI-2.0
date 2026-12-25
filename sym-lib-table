@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SG") (type "KiCad") (uri "${KIPRJMOD}/SG.kicad_sym") (options "") (descr "Sensor Guard components"))
+)
